@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0704-binary-search) |
 | [1331-rank-transform-of-an-array](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1331-rank-transform-of-an-array) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,8 +64,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0152-maximum-product-subarray) |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Enumeration
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1291-sequential-digits) |
+## Math
+|  |
+| ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+## Number Theory
+|  |
+| ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 <!---LeetCode Topics End-->
