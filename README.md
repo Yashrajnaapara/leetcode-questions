@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0145-binary-tree-postorder-traversal) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0100-same-tree) |
 | [1254-number-of-closed-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3310-remove-methods-from-project) |
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0145-binary-tree-postorder-traversal) |
@@ -406,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0145-binary-tree-postorder-traversal) |
