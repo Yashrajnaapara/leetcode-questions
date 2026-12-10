@@ -496,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2236-root-equals-sum-of-children](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/2236-root-equals-sum-of-children) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -515,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2236-root-equals-sum-of-children](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/2236-root-equals-sum-of-children) |
 ## Bracket Sequences
 |  |
 | ------- |
