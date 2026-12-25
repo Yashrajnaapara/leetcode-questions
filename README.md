@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3310-remove-methods-from-project) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3310-remove-methods-from-project) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2685-count-the-number-of-complete-components](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/2685-count-the-number-of-complete-components) |
@@ -105,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1020-number-of-enclaves](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1140-stone-game-ii](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -522,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1254-number-of-closed-islands) |
 | [1901-find-a-peak-element-ii](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/1901-find-a-peak-element-ii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yashrajnaapara/leetcode-questions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
